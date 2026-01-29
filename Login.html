@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.login-card {
+    background: white;
+    width: 100%;
+    max-width: 440px;
+    padding: 50px 40px;
+    border-radius: 15px;
+    position: relative;
+    text-align: center;
+}
+
+.close-x {
+    position: absolute;
+    top: 20px;
+    right: 25px;
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.title {
+    font-size: 42px;
+    font-weight: 900;
+    letter-spacing: -1px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #666;
+    font-size: 16px;
+    margin-bottom: 35px;
+}
+
+/* Input Styles */
+.input-container {
+    background-color: #f4f4f4;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    padding: 15px 20px;
+    margin-bottom: 15px;
+}
+
+.icon {
+    font-size: 18px;
+    margin-right: 15px;
+    opacity: 0.6;
+}
+
+input {
+    border: none;
+    background: transparent;
+    outline: none;
+    font-size: 16px;
+    width: 100%;
+}
+
+/* Buttons */
+.main-login-btn {
+    background-color: #ff7b66;
+    color: white;
+    border: none;
+    width: 60%;
+    padding: 14px;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: 500;
+    cursor: pointer;
+    margin: 20px 0;
+}
+
+.divider-container {
+    display: flex;
+    align-items: center;
+    margin: 20px 0;
+}
+
+.line {
+    flex: 1;
+    height: 1px;
+    background: #ccc;
+}
+
+.divider-text {
+    padding: 0 10px;
+    font-size: 13px;
+    color: #666;
+}
+
+/* Social Buttons */
+.social-btn {
+    width: 100%;
+    background-color: #f4f4f4;
+    border: none;
+    border-radius: 12px;
+    padding: 15px;
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    color: #331d1d;
+}
+
+.social-logo {
+    width: 22px;
+    height: 22px;
+    margin-right: 12px;
+}
+</style>
+</head>
+<body>
+
+    <div class="login-card">
+        <button class="close-x">&times;</button>
+        
+        <header>
+            <h1 class="title">LOGIN</h1>
+            <p class="subtitle">How to I started lorem Ipsum dolor At?</p>
+        </header>
+
+        <form class="login-form">
+            <div class="input-container">
+                <span class="icon">👤</span>
+                <input type="text" placeholder="Username">
+            </div>
+
+            <div class="input-container">
+                <span class="icon">🔒</span>
+                <input type="password" placeholder="Password">
+            </div>
+
+          <a href="Home.html"><button type="submit" class="main-login-btn">Login</button></a>  
+        </form>
+
+        <div class="divider-container">
+            <div class="line"></div>
+            <span class="divider-text">or continue with</span>
+            <div class="line"></div>
+        </div>
+
+        <div class="social-login">
+            <button class="social-btn">
+                <img src="https://www.gstatic.com/images/branding/product/1x/gsa_512dp.png" alt="Google" class="social-logo">
+                <a style="text-decoration: none; color:black;" href="Home.html">Continue with google</a> 
+            </button>
+            <button class="social-btn">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg" alt="Apple" class="social-logo">
+                Continue with Apple
+            </button>
+        </div>
+    </div>
+
+</body>
+</html>

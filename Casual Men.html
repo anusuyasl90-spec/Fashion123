@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Fashion World- Casual Men</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto'
+}
+
+body {
+    background: #fff;
+    color: #333;
+}
+
+/* NAVBAR */
+.navbar {
+    background-color: #e4d6d6;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 80px;
+}
+
+.navbar nav a {
+font-size: 25px;
+    margin: 0 15px;
+    text-decoration: none;
+    color: #333;
+    gap:10px;
+}
+.nav-icons{
+    display: flex;
+    align-items: center;
+    gap:25px;
+}
+.nav-icons i{
+    font-size: 20px;
+    padding:20px;
+    gap:10px;
+}
+.login-btn {
+    padding: 8px 15px;
+    border: none;
+    font-size: 20px;
+    background: #222;
+    color: #fff;
+    border-radius: 10px;
+}
+/* LAYOUT */
+.main {
+    margin-top: 30px;
+    display: grid;
+    grid-template-columns: 250px 1fr;
+    gap: 40px;
+    padding: 0 60px;
+}
+
+/* SIDEBAR */
+.sidebar {
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.box {
+    margin-bottom: 40px;
+}
+
+.box h4 {
+font-size: 30px;
+    margin-bottom: 15px;
+    font-weight: 400;
+}
+
+.box p {
+    font-size: 20px;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.box .active {
+    background: #ccc;
+}
+
+.sizes {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.sizes span {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+/* PRODUCTS */
+.products {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+}
+
+.card h4 {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+.card p {
+    font-size: 14px;
+    color: gray;
+}
+
+/* IMAGE EFFECTS */
+.img-box {
+    position: relative;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.img-box img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    transition: 0.4s;
+}
+
+.img-box::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(255,255,255,0.15);
+    opacity: 0;
+    transition: 0.4s;
+}
+
+.img-box:hover img {
+    transform: scale(1.04);
+    filter: brightness(1.08);
+    box-shadow: inset 0 0 30px rgba(0,0,0,0.15);
+}
+
+.img-box:hover::after {
+    opacity: 1;
+}
+
+.heart {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: #fff;
+    color: red;
+    padding: 6px 9px;
+    border-radius: 50%;
+    opacity: 0;
+    transition: 0.4s;
+}
+
+.img-btn {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #ff6f61;
+    color: #fff;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 20px;
+    opacity: 0;
+    transition: 0.4s;
+}
+
+.img-box:hover .heart,
+.img-box:hover .img-btn {
+    opacity: 1;
+}
+
+/* BACK */
+.back {
+    text-align: center;
+    margin: 40px 0;
+}
+
+.back button {
+    background: #ff6f61;
+    color: #fff;
+    border: none;
+    padding: 10px 30px;
+    border-radius: 10px;
+}
+/* FOOTER */
+.footer {
+    background: #222;
+    color: #ccc;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    padding: 50px;
+}
+.footer p{
+    color:#777;
+}
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+    <div class="logo"><img src="logo.png"></div>
+    <nav>
+        <a href="Home.html">Home</a>
+        <a href="Categories.html">Categories</a>
+        <a href="About Us.html">About Us</a>
+        <a href="Contact.html">Contact</a>
+    </nav>
+    <div class="nav-icons">
+       <a href="Shopping Cart.html"><i class="fa-solid fa-cart-shopping"></i></a> 
+       <a href="User.html"><i class="fa-regular fa-user"></i></a> 
+       <a href="Login.html"><button class="login-btn">Login</button></a> 
+    </div>
+    
+</header>
+<!-- MAIN LAYOUT -->
+<div class="main">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <div class="box">
+            <h4>categories</h4>
+          <a href="Casual.html"><p>All</p></a>  
+           <a href="Casual Men.html"><p class="active">Men</p></a> 
+           <a href="Casual Women.html"><p>Women</p></a> 
+           <a href="Casual Kids.html"><p>Kids</p></a> 
+        </div>
+
+        <div class="box">
+            <h4>Size</h4>
+            <div class="sizes">
+                <span>S</span><span>L</span>
+                <span>M</span><span>XL</span>
+                <span>XXL</span><span>XXXL</span>
+            </div>
+        </div>
+    </aside>
+
+    <!-- PRODUCTS -->
+    <section class="products">
+        <!-- CARD -->
+    <div class="card">
+    <div class="img-box">
+        <img src="pic52.jpg" alt="product">
+
+        <!-- Heart icon -->
+        <div class="heart">❤</div>
+
+        <!-- Button -->
+        <button class="img-btn">Buy Now</button>
+    </div>
+
+    <h4>T-Shirt & Jean <span>$800</span></h4>
+    <p>Casual wear</p>
+</div>
+
+    <!-- CARD -->
+    <div class="card">
+    <div class="img-box">
+        <img src="pic52.jpg" alt="product">
+
+        <!-- Heart icon -->
+        <div class="heart">❤</div>
+
+        <!-- Button -->
+        <button class="img-btn">Buy Now</button>
+    </div>
+
+    <h4>T-Shirt & Jean <span>$800</span></h4>
+    <p>Casual wear</p>
+</div>
+
+    <!-- CARD -->
+    <div class="card">
+    <div class="img-box">
+        <img src="pic53.jpg" alt="product">
+
+        <!-- Heart icon -->
+        <div class="heart">❤</div>
+
+        <!-- Button -->
+        <button class="img-btn">But Now</button>
+    </div>
+
+    <h4>T-Shirt & Jean <span>$800</span></h4>
+    <p>Casual wear</p>
+</div>
+
+    <!-- CARD -->
+    <div class="card">
+    <div class="img-box">
+        <img src="pic54.jpg" alt="product">
+
+        <!-- Heart icon -->
+        <div class="heart">❤</div>
+
+        <!-- Button -->
+        <button class="img-btn">Buy Now</button>
+    </div>
+
+    <h4>T-Shirt & Jean <span>$800</span></h4>
+    <p>Casual wear</p>
+</div>
+
+<!-- CARD -->
+    <div class="card">
+    <div class="img-box">
+        <img src="pic54.jpg" alt="product">
+
+        <!-- Heart icon -->
+        <div class="heart">❤</div>
+
+        <!-- Button -->
+        <button class="img-btn">Buy Now</button>
+    </div>
+
+    <h4>T-Shirt & Jean <span>$800</span></h4>
+    <p>Casual wear</p>
+</div>
+
+<!-- CARD -->
+    <div class="card">
+    <div class="img-box">
+        <img src="pic55.jpg" alt="product">
+
+        <!-- Heart icon -->
+        <div class="heart">❤</div>
+
+        <!-- Button -->
+        <button class="img-btn">Buy Now</button>
+    </div>
+
+    <h4>T-Shirt & Jean <span>$800</span></h4>
+    <p>Casual wear</p>
+</div>
+
+<!-- CARD -->
+    <div class="card">
+    <div class="img-box">
+        <img src="pic56.jpg" alt="product">
+
+        <!-- Heart icon -->
+        <div class="heart">❤</div>
+
+        <!-- Button -->
+        <button class="img-btn">Buy Now</button>
+    </div>
+
+    <h4>T-Shirt & Jean <span>$800</span></h4>
+    <p>Casual wear</p>
+</div>
+<!-- CARD -->
+    <div class="card">
+    <div class="img-box">
+        <img src="pic56.jpg" alt="product">
+
+        <!-- Heart icon -->
+        <div class="heart">❤</div>
+
+        <!-- Button -->
+        <button class="img-btn">Buy Now</button>
+    </div>
+
+    <h4>T-Shirt & Jean <span>$800</span></h4>
+    <p>Casual wear</p>
+</div>
+<!-- CARD -->
+    <div class="card">
+    <div class="img-box">
+        <img src="pic57.jpg" alt="product">
+
+        <!-- Heart icon -->
+        <div class="heart">❤</div>
+
+        <!-- Button -->
+        <button class="img-btn">Buy Now</button>
+    </div>
+
+    <h4>T-Shirt & Jean <span>$800</span></h4>
+    <p>Casual wear</p>
+</div>
+
+<!-- CARD -->
+    <div class="card">
+    <div class="img-box">
+        <img src="pic56.jpg" alt="product">
+
+        <!-- Heart icon -->
+        <div class="heart">❤</div>
+
+        <!-- Button -->
+        <button class="img-btn">Buy Now</button>
+    </div>
+
+    <h4>T-Shirt & Jean <span>$800</span></h4>
+    <p>Casual wear</p>
+</div>
+
+<!-- CARD -->
+    <div class="card">
+    <div class="img-box">
+        <img src="pic56.jpg" alt="product">
+
+        <!-- Heart icon -->
+        <div class="heart">❤</div>
+
+        <!-- Button -->
+        <button class="img-btn">Buy Now</button>
+    </div>
+
+    <h4>T-Shirt & Jean <span>$800</span></h4>
+    <p>Casual wear</p>
+</div>
+
+<!-- CARD -->
+    <div class="card">
+    <div class="img-box">
+        <img src="pic57.jpg" alt="product">
+
+        <!-- Heart icon -->
+        <div class="heart">❤</div>
+
+        <!-- Button -->
+        <button class="img-btn">Buy Now</button>
+    </div>
+
+    <h4>T-Shirt & Jean <span>$800</span></h4>
+    <p>Casual wear</p>
+</div>
+</div>
+
+
+    </section>
+</div>
+
+<!-- BACK -->
+<div class="back">
+    <button>← Back</button>
+</div>
+<!-- FOOTER -->
+<footer class="footer">
+    <div>
+        <h3>LUXE.</h3>
+        <p>Premium fashion for the modern connoisseur.Elevate your style with our curated collections.</p>
+    <img src="Container.png">
+    </div>
+    <div>
+        <h4>Shop</h4>
+        <p>Women</p>
+        <p>Men</p>
+        <p>Accessories</p>
+        <p>New Arrivals</p>
+        <p>Sale</p>
+    </div>
+    <div>
+        <h4>Help</h4>
+        <p>Customer Service</p>
+        <p>My Account</p>
+        <p>Find a Store</p>
+        <p>Shipping & Returns</p>
+        <p>FAQ</p>
+    </div>
+    <div>
+        <h4>About</h4>
+        <p>Our Story</p>
+        <p>Careers</p>
+        <p>Corporate Responsibility</p>
+        <p>Press</p>
+    </div>
+</footer>
+</body>
+</html>

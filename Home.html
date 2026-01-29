@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Fashion World-Home</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto'
+}
+
+body {
+    background: #fff;
+    color: #333;
+}
+
+/* NAVBAR */
+.navbar {
+    background-color: #e4d6d6;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 80px;
+}
+
+.navbar nav a {
+font-size: 25px;
+    margin: 0 15px;
+    text-decoration: none;
+    color: #333;
+    gap:10px;
+}
+.nav-icons{
+    display: flex;
+    align-items: center;
+    gap:25px;
+}
+.nav-icons i{
+    font-size: 20px;
+    padding:20px;
+    gap:10px;
+}
+.login-btn {
+    padding: 8px 15px;
+    border: none;
+    font-size: 20px;
+    background: #222;
+    color: #fff;
+    border-radius: 10px;
+}
+
+/* HERO */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    padding: 60px;
+}
+
+.hero-text {
+    width: 40%;
+}
+
+.hero-text h1 {
+    color:#777;
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    color: #cab9b9;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.shop-btn {
+    background: #ff6f61;
+    color: #fff;
+    border: none;
+    font-size: 20px;
+    padding: 12px 24px;
+    border-radius: 20px;
+}
+
+.hero-images {
+    display: flex;
+    gap: 15px;
+}
+
+.hero-images img {
+    width: 140px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* CATEGORIES */
+.categories {
+    text-align: center;
+    padding: 60px 0;
+    background: #f7f7f7;
+}
+.categories h2{
+    font-size: 40px;
+}
+.categories p{
+    font: 20px;
+    color:#777;
+}
+.image-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 40px;
+}
+
+.img-card {
+    position: relative;        /* IMPORTANT */
+    height: 320px;
+    width:350px;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.img-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.2s ease;   /* smooth zoom */
+
+}
+/* ZOOM-IN ON HOVER / TOUCH */
+.img-card:hover img {
+    transform: scale(1.15);
+}
+
+/* CENTER TEXT */
+.img-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    background: rgba(0,0,0,0.4);
+    padding: 10px 20px;
+    border-radius: 8px;
+    z-index: 2;
+}
+
+/* OPTIONAL: DARK OVERLAY */
+.img-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.25);
+}
+
+/* OFFER */
+.offer {
+    height: 250px;
+    background: url('pic9.jpg') center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.offer h1 {
+    font-size: 60px;
+    background: rgba(255,255,255,0.8);
+    padding: 10px 30px;
+}
+
+.product-section {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+/* Card */
+.card {
+    position: relative;
+    height: 320px;
+    margin-top: 50px;
+    border-radius: 15px;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+/* Image */
+.card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+/* Zoom effect */
+.card:hover img {
+    transform: scale(1.1);
+}
+
+/* Overlay */
+.overlay {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    padding: 20px;
+    background: linear-gradient(to top, rgba(0,0,0,0.6), transparent);
+    color: #000;
+}
+
+/* Title */
+.overlay h3 {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* Description */
+.overlay p {
+    font-size: 14px;
+    margin: 5px 0 15px;
+    color: #333;
+}
+
+/* Rating + Price */
+.bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.rating {
+    font-size: 18px;
+    color: #000;
+}
+
+.rating span {
+    color: gold;
+}
+
+.price {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 12px;
+    background: #ff6f61;
+    border: none;
+    border-radius: 10px;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background: #ff4b3a;
+}
+
+/* NEWSLETTER */
+.newsletter {
+    text-align: center;
+    padding: 60px;
+    background: #fafafa;
+}
+.newsletter h2{
+    font-size: 30px;
+}
+.newsletter p{
+    font-size: 20px;
+    color: #777;
+}
+.newsletter input {
+    padding: 10px;
+    width: 150px;
+}
+
+.newsletter button {
+    width:100px;
+    padding: 10px 20px;
+    background: #ff6f61;
+    border: none;
+    color: white;
+}
+
+/* FOOTER */
+.footer {
+    background: #222;
+    color: #ccc;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    padding: 50px;
+}
+.footer p{
+    color:#777;
+}
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+    <div class="logo"><img src="logo.png"></div>
+    <nav>
+        <a href="Home.html">Home</a>
+        <a href="Categories.html">Categories</a>
+        <a href="About Us.html">About Us</a>
+        <a href="Contact.html">Contact</a>
+    </nav>
+    <div class="nav-icons">
+       <a  style="text-decoration: none; color:black;" href="Shopping Cart.html"><i class="fa-solid fa-cart-shopping"></i></a> 
+       <a  style="text-decoration: none; color:black;" href="User.html"><i class="fa-regular fa-user"></i></a> 
+       <a  style="text-decoration: none; color:black;" href="Login.html"><button class="login-btn">Login</button></a> 
+    </div>
+    
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero">
+    <div class="hero-text">
+        <h1>Elevate Your Style This Season</h1>
+        <p>Discover our new collection of premium fashion pieces designed for the modern connoisseur.</p>
+        <button class="shop-btn">Go To Shop</button>
+    </div>
+
+    <div class="hero-images">
+        <img src="pic1.jpg" />
+        <img src="pic2.jpg" />
+        <img src="pic3.jpg" />
+        <img src="pic4.jpg" />
+    </div>
+</section>
+
+<!-- CATEGORY SECTION -->
+<section class="categories">
+    <h2>Shop By Category</h2>
+    <p>Curated collections for every occasion</p>
+
+    <div class="image-grid">
+
+   <div class="img-card">
+       <img src="pic5.jpg">
+       <a href="Modern.html"><div class="img-text">Modern</div></a> 
+    </div>
+
+    <div class="img-card">
+        <img src="pic6.jpg">
+        <div class="img-text">Casual</div>
+    </div>
+
+    <div class="img-card">
+        <img src="pic7.jpg">
+        <div class="img-text">Traditional</div>
+    </div>
+
+    <div class="img-card">
+        <img src="pic8.jpg">
+        <div class="img-text">Formal</div>
+    </div>
+
+</div>
+
+</section>
+
+<!-- OFFER SECTION -->
+<section class="offer">
+    <h1>50% OFF</h1>
+</section>
+
+<!-- PRODUCTS -->
+<div class="product-section">
+
+    <!-- Card 1 -->
+    <div class="card">
+        <img src="pic10.jpg" alt="T-shirt">
+        <div class="overlay">
+            <h3>T- Shirt</h3>
+            <p>Cotton Cloths for Summer</p>
+
+            <div class="bottom">
+                <span class="rating">4 ★</span>
+                <span class="price">$250</span>
+            </div>
+
+            <button>Buy Now</button>
+        </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="card">
+        <img src="pic11.jpg" alt="Scout">
+        <div class="overlay">
+            <h3>Scout</h3>
+            <p>Cotton Cloths for Summer</p>
+
+            <div class="bottom">
+                <span class="rating">4 ★</span>
+                <span class="price">$250</span>
+            </div>
+
+            <button>Buy Now</button>
+        </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="card">
+        <img src="pic12.jpg" alt="Gown">
+        <div class="overlay">
+            <h3>Gown</h3>
+            <p>Cotton Cloths for Summer</p>
+
+            <div class="bottom">
+                <span class="rating">4 ★</span>
+                <span class="price">$250</span>
+            </div>
+
+            <button>Buy Now</button>
+        </div>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="card">
+        <img src="pic13.jpg" alt="Top">
+        <div class="overlay">
+            <h3>Top</h3>
+            <p>Cotton Cloths for Summer</p>
+
+            <div class="bottom">
+                <span class="rating">4 ★</span>
+                <span class="price">$250</span>
+            </div>
+
+            <button>Buy Now</button>
+        </div>
+    </div>
+
+</div>
+<!-- NEWSLETTER -->
+<section class="newsletter">
+    <h2>Subscribe to Our Newsletter</h2>
+    <p>Be the first to know about new collections and exclusive offers</p>
+    <input type="email" placeholder="Enter your email">
+    <button>Subscribe</button>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div>
+        <h3>LUXE.</h3>
+        <p>Premium fashion for the modern connoisseur.Elevate your style with our curated collections.</p>
+    <img src="Container.png">
+    </div>
+    <div>
+        <h4>Shop</h4>
+        <p>Women</p>
+        <p>Men</p>
+        <p>Accessories</p>
+        <p>New Arrivals</p>
+        <p>Sale</p>
+    </div>
+    <div>
+        <h4>Help</h4>
+        <p>Customer Service</p>
+        <p>My Account</p>
+        <p>Find a Store</p>
+        <p>Shipping & Returns</p>
+        <p>FAQ</p>
+    </div>
+    <div>
+        <h4>About</h4>
+        <p>Our Story</p>
+        <p>Careers</p>
+        <p>Corporate Responsibility</p>
+        <p>Press</p>
+    </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Checkout</title>
+    <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto'
+}
+
+body {
+    background: #fff;
+    color: #333;
+}
+
+/* NAVBAR */
+.navbar {
+    background-color: #e4d6d6;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 80px;
+}
+
+.navbar nav a {
+font-size: 25px;
+    margin: 0 15px;
+    text-decoration: none;
+    color: #333;
+    gap:10px;
+}
+.nav-icons{
+    display: flex;
+    align-items: center;
+    gap:25px;
+}
+.nav-icons i{
+    font-size: 20px;
+    padding:20px;
+    gap:10px;
+}
+.login-btn {
+    padding: 8px 15px;
+    border: none;
+    font-size: 20px;
+    background: #222;
+    color: #fff;
+    border-radius: 10px;
+}
+
+/* TITLE */
+.title{
+    text-align:center;
+    margin:30px 0;
+}
+
+/* STEPS */
+.steps{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+}
+.step{
+    width:28px;height:28px;
+    border-radius:50%;
+    border:1px solid #ccc;
+    display:flex;align-items:center;justify-content:center;
+}
+.active{
+    background:#ff6f61;
+    color:#fff;
+    border:none;
+}
+.step-text{margin-right:10px;color:#777}
+.active-text{color:#000;font-weight:bold}
+.line{
+    width:60px;height:2px;
+    background:#ccc;
+}
+.active-line{background:#ff6f61}
+
+/* MAIN */
+.checkout-container{
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    gap:40px;
+    padding:40px 80px;
+}
+
+/* FORM */
+.form-section label{
+    display:block;
+    margin:15px 0 5px;
+}
+.form-section input{
+    width:100%;
+    padding:10px;
+    border:1px solid #ddd;
+    border-radius:5px;
+}
+.row{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+}
+.row div:last-child{grid-column:auto}
+.radio{margin:8px 0}
+.promo{
+    display:flex;
+}
+.promo input{flex:1}
+.promo button{
+    background:#ff6f61;
+    border:none;
+    color:#fff;
+    padding:10px 15px;
+}
+.continue{
+    margin-top:30px;
+    background:#2d63e6;
+    color:#fff;
+    border:none;
+    padding:12px 30px;
+    border-radius:6px;
+    font-size: 20px;
+}
+
+/* SUMMARY */
+.summary{
+    border-left:1px solid #ddd;
+    padding-left:30px;
+}
+.product{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin:20px 0;
+}
+.product img{
+    width:60px;
+    height:60px;
+}
+.price p,
+.price h4{
+    display:flex;
+    justify-content:space-between;
+    margin:10px 0;
+}
+
+/* FOOTER */
+footer{
+    background:#2b2b2b;
+    color:#bbb;
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    padding:50px 80px;
+}
+footer h4{color:#fff;margin-bottom:15px}
+.icons{display:flex;gap:15px;margin-top:15px}
+
+</style>
+    </head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+    <div class="logo"><img src="logo.png"></div>
+    <nav>
+        <a href="Home.html">Home</a>
+        <a href="Categories.html">Categories</a>
+        <a href="About Us.html">About Us</a>
+        <a href="Contact.html">Contact</a>
+    </nav>
+    <div class="nav-icons">
+       <a href="Shopping Cart.html"><i class="fa-solid fa-cart-shopping"></i></a> 
+       <a href="User.html"><i class="fa-regular fa-user"></i></a> 
+       <a href="Login.html"><button class="login-btn">Login</button></a> 
+    </div>
+    
+</header>
+
+<h1 class="title">Checkout</h1>
+
+<!-- STEPS -->
+<div class="steps">
+    <div class="step active">1</div>
+    <span class="step-text active-text">Shipping</span>
+    <div class="line active-line"></div>
+
+    <div class="step">2</div>
+    <span class="step-text">Payment</span>
+    <div class="line"></div>
+
+    <div class="step">3</div>
+    <span class="step-text">Confirm</span>
+</div>
+
+<!-- MAIN -->
+<div class="checkout-container">
+
+    <!-- LEFT FORM -->
+    <div class="form-section">
+        <h3>Delivery Information</h3>
+
+        <div class="row">
+            <div>
+                <label>First Name</label>
+                <input value="Gayathiri">
+            </div>
+            <div>
+                <label>Last Name</label>
+                <input value="S">
+            </div>
+        </div>
+
+        <label>Email Address</label>
+        <input value="gayu123@gmail.com">
+
+        <label>Phone Number</label>
+        <input>
+
+        <label>Street Address</label>
+        <input>
+
+        <div class="row">
+            <div>
+                <label>City</label>
+                <input>
+            </div>
+            <div>
+                <label>State / Province</label>
+                <input>
+            </div>
+            <div>
+                <label>ZIP / Postal Code</label>
+                <input>
+            </div>
+        </div>
+
+        <label>Country</label>
+        <input>
+
+        <h3>Payment Options</h3>
+        <div class="radio">
+            <input type="radio" checked> Card
+        </div>
+        <div class="radio">
+            <input type="radio"> UPI
+        </div>
+        <div class="radio">
+            <input type="radio"> Netbanking
+        </div>
+
+        <h3>Promo Code</h3>
+        <div class="promo">
+            <input placeholder="Enter promo code">
+            <button>Apply</button>
+        </div>
+
+     <a href="Payment Details.html"> <button class="continue">Continue to Payment</button></a>  
+    </div>
+
+    <!-- RIGHT SUMMARY -->
+    <div class="summary">
+        <h3>Order Summary</h3>
+
+        <div class="product">
+            <img src="pic82 (1).jpg">
+            <div>
+                <p>Product Name 1</p>
+                <span>Quantity: 1</span>
+            </div>
+            <strong>$29.99</strong>
+        </div>
+
+        <div class="product">
+            <img src="pic82 (2).jpg">
+            <div>
+                <p>Product Name 2</p>
+                <span>Quantity: 2</span>
+            </div>
+            <strong>$49.98</strong>
+        </div>
+
+        <div class="price">
+            <p>Subtotal <span>$79.97</span></p>
+            <p>Shipping <span>$5.00</span></p>
+            <h4>Total <span>$84.97</span></h4>
+        </div>
+    </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <div class="footer-box">
+        <h3>LUXE.</h3>
+        <p>
+            Premium fashion for the modern connoisseur.
+            Elevate your style with our curated collections.
+        </p>
+        <div class="socials">
+            <i class="fa-brands fa-facebook-f"></i>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-brands fa-youtube"></i>
+        </div>
+    </div>
+
+    <div class="footer-box">
+        <h4>Shop</h4>
+        <p>Women</p>
+        <p>Men</p>
+        <p>Accessories</p>
+        <p>New Arrivals</p>
+        <p>Sale</p>
+    </div>
+
+    <div class="footer-box">
+        <h4>Help</h4>
+        <p>Customer Service</p>
+        <p>My Account</p>
+        <p>Find a Store</p>
+        <p>Shipping & Returns</p>
+        <p>FAQ</p>
+    </div>
+
+    <div class="footer-box">
+        <h4>About</h4>
+        <p>Our Story</p>
+        <p>Careers</p>
+        <p>Corporate Responsibility</p>
+        <p>Press</p>
+    </div>
+</footer>
+
+</body>
+</html>

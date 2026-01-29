@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: #f5f5f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.modal-container {
+    background: white;
+    width: 100%;
+    max-width: 450px;
+    padding: 40px;
+    border-radius: 12px;
+    position: relative;
+    text-align: center;
+}
+
+.close-btn {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    color: #333;
+}
+
+h1 {
+    font-weight: 300;
+    font-size: 48px;
+    margin-bottom: 5px;
+}
+
+.brand-name {
+    font-weight: 800;
+    font-size: 20px;
+    margin-bottom: 40px;
+    text-transform: capitalize;
+}
+
+.instruction {
+    color: #666;
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+/* Input Field Styling */
+.input-group {
+    display: flex;
+    align-items: center;
+    background: #f8f8f8;
+    border-radius: 10px;
+    padding: 12px 20px;
+    margin-bottom: 10px;
+}
+
+.country-code {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 500;
+}
+
+.divider {
+    width: 1px;
+    height: 20px;
+    background: #ccc;
+    margin: 0 15px;
+}
+
+.mobile-input {
+    border: none;
+    background: transparent;
+    outline: none;
+    font-size: 16px;
+    width: 100%;
+    color: #333;
+}
+
+.alt-login {
+    text-align: right;
+    margin-bottom: 25px;
+}
+
+.alt-login a {
+    text-decoration: none;
+    color: #000;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+/* Legal Footer */
+.legal-text {
+    font-size: 13px;
+    color: #333;
+    line-height: 1.5;
+    margin-bottom: 40px;
+    text-align: left;
+}
+
+.legal-text a {
+    color: #000;
+    text-decoration: underline;
+}
+
+/* The Action Button */
+.continue-btn {
+    background-color: #ff7b66; /* Matching the coral color */
+    color: white;
+    border: none;
+    padding: 15px 60px;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+.continue-btn:hover {
+    opacity: 0.9;
+}
+</style>
+</head>
+<body>
+
+    <div class="modal-container">
+        <button class="close-btn">&times;</button>
+        
+        <header>
+            <h1>Welcome to</h1>
+            <h2 class="brand-name">Luxury Fashion World</h2>
+        </header>
+
+        <main>
+            <p class="instruction">Please Enter Your Mobile Number</p>
+            
+            <div class="input-group">
+                <div class="country-code">
+                    <span class="phone-icon">📞</span>
+                    <span>+91</span>
+                </div>
+                <div class="divider"></div>
+                <input type="tel" placeholder="Mobile number" class="mobile-input">
+            </div>
+
+            <div class="alt-login">
+                <a href="#">Use E-Mail</a>
+            </div>
+
+            <div class="legal-text">
+                This site is protected by reCAPTCHA and the Google 
+                <a href="#">Privacy Policy</a> and <a href="#">Terms of Service</a> apply. 
+                On Clicking Continue, I agree to <a href="#">Terms of Service</a> & <a href="#">Privacy Policy</a>
+            </div>
+
+           <a style="text-decoration: none; color:black;" href="Login.html"><button class="continue-btn">Continue</button></a> 
+        </main>
+    </div>
+
+</body>
+</html>

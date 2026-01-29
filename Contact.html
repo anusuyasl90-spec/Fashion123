@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact Us</title>
+    <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto'
+}
+
+body {
+    background: #fff;
+    color: #333;
+}
+
+/* NAVBAR */
+.navbar {
+    background-color: #e4d6d6;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 80px;
+}
+
+.navbar nav a {
+font-size: 25px;
+    margin: 0 15px;
+    text-decoration: none;
+    color: #333;
+    gap:10px;
+}
+.nav-icons{
+    display: flex;
+    align-items: center;
+    gap:25px;
+}
+.nav-icons i{
+    font-size: 20px;
+    padding:20px;
+    gap:10px;
+}
+.login-btn {
+    padding: 8px 15px;
+    border: none;
+    font-size: 20px;
+    background: #222;
+    color: #fff;
+    border-radius: 10px;
+}
+
+/* PAGE TITLE */
+.page-title {
+    text-align: center;
+    margin: 50px 0;
+    font-size: 28px;
+}
+
+/* CONTACT CARD */
+.contact-card {
+    width: 700px;
+    margin: auto;
+    padding: 50px;
+    border: 1px solid #aaa;
+    border-radius: 40px;
+}
+
+.contact-card h2 {
+    font-size: 26px;
+}
+
+.contact-card h2 span {
+    color: #2d6cff;
+}
+
+.contact-card p {
+    margin: 10px 0 40px;
+}
+
+.contact-card label {
+    display: block;
+    margin-top: 25px;
+}
+
+.contact-card input[type="text"],
+.contact-card input[type="email"] {
+    width: 100%;
+    border: none;
+    border-bottom: 1px solid #444;
+    padding: 10px 0;
+    outline: none;
+}
+
+.checkbox {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 35px 0;
+}
+
+.contact-card button {
+    width: 100%;
+    padding: 15px;
+    background: #2d63e6;
+    border: none;
+    border-radius: 15px;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+/* FOOTER */
+footer {
+    margin-top: 80px;
+    background: #2b2b2b;
+    color: #bbb;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    padding: 50px 80px;
+    gap: 40px;
+}
+
+footer h3,
+footer h4 {
+    color: #fff;
+    margin-bottom: 15px;
+}
+
+footer p {
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.socials {
+    display: flex;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+</style>
+    </head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+    <div class="logo"><img src="logo.png"></div>
+    <nav>
+        <a href="Home.html">Home</a>
+        <a href="Categories.html">Categories</a>
+        <a href="About Us.html">About Us</a>
+        <a href="Contact.html">Contact</a>
+    </nav>
+    <div class="nav-icons">
+       <a href="Shopping Cart.html"><i class="fa-solid fa-cart-shopping"></i></a> 
+       <a href="User.html"><i class="fa-regular fa-user"></i></a> 
+       <a href="Login.html"><button class="login-btn">Login</button></a> 
+    </div>
+    
+</header>
+<!-- PAGE TITLE -->
+<h1 class="page-title">Contact Us</h1>
+
+<!-- CONTACT CARD -->
+<div class="contact-card">
+    <h2>Contact <span>Us</span></h2>
+    <p>Let’s get in touch!</p>
+
+    <form>
+        <label>Name</label>
+        <input type="text">
+
+        <label>Email</label>
+        <input type="email">
+
+        <label>contact</label>
+        <input type="text">
+
+        <div class="checkbox">
+            <input type="checkbox">
+            <span>I would like to revive newsletter</span>
+        </div>
+
+       <a href="Home.html"><button type="submit">Submit</button></a> 
+    </form>
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <div class="footer-box">
+        <h3>LUXE.</h3>
+        <p>
+            Premium fashion for the modern connoisseur.
+            Elevate your style with our curated collections.
+        </p>
+        <div class="socials">
+            <i class="fa-brands fa-facebook-f"></i>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-brands fa-youtube"></i>
+        </div>
+    </div>
+
+    <div class="footer-box">
+        <h4>Shop</h4>
+        <p>Women</p>
+        <p>Men</p>
+        <p>Accessories</p>
+        <p>New Arrivals</p>
+        <p>Sale</p>
+    </div>
+
+    <div class="footer-box">
+        <h4>Help</h4>
+        <p>Customer Service</p>
+        <p>My Account</p>
+        <p>Find a Store</p>
+        <p>Shipping & Returns</p>
+        <p>FAQ</p>
+    </div>
+
+    <div class="footer-box">
+        <h4>About</h4>
+        <p>Our Story</p>
+        <p>Careers</p>
+        <p>Corporate Responsibility</p>
+        <p>Press</p>
+    </div>
+</footer>
+
+</body>
+</html>
